@@ -8,6 +8,10 @@ cv.imshow('Cat', img)
 
 cv.waitKey(0)
 
+def changeRes(width, height): ## Works only for LIVE videos 
+    capture.set(3, width)   ## 3 refers to Width
+    capture.set(4, height)  ## 4 refers to Height
+
 def rescaleFrame(frame, scale = 0.75):
     width = int(frame.shape[1] * scale)
     height = int(frame.shape[0] * scale)
