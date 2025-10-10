@@ -13,8 +13,21 @@ cv.imshow('Park', img)
 ## Blurring an image
 
 ## --> Removes noise from image 
-blur = cv.GaussianBlur(img, (9,9),cv.BORDER_DEFAULT)
-cv.imshow('Blur', blur)
+#blur = cv.GaussianBlur(img, (9,9),cv.BORDER_DEFAULT)
+#cv.imshow('Blur', blur)
 
+
+
+
+#### FUNCTION 3 ####
+## Edge Cascading    ---> Trying to find edges present in the image. 
+  ## Canny Edge Detector 
+canny = cv.Canny(img, 125, 175)
+#cv.imshow('Canny Edges : ', canny)
+
+
+#### FUNCTION 4 #### 
+## Dialating the image 
+
+dilated = cv.dilate(canny, )
 cv.waitKey(0)
-
